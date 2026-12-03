@@ -46,10 +46,11 @@ I'm looking forward to growing as a developer, contributing to real-world projec
 
 ## 📊 GitHub Stats
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=luiz-antonio-dev&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiz-antonio-dev&layout=compact&theme=tokyonight" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=luiz-antonio-dev&show_icons=true&theme=tokyonight" height="170" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiz-antonio-dev&layout=compact&theme=tokyonight" height="170" />
+</div>
 
 ---
 
