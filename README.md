@@ -44,16 +44,6 @@ I'm looking forward to growing as a developer, contributing to real-world projec
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=luiz-antonio-dev&show_icons=true&theme=tokyonight" height="170" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiz-antonio-dev&layout=compact&theme=tokyonight" height="170" />
-</div>
-
----
-
 ## 🚀 Philosophy
 
 > _"If you can envision that future, start working to become the person who lives it."_
