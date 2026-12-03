@@ -20,9 +20,11 @@ I'm looking forward to growing as a developer, contributing to real-world projec
   <a href="https://github.com/luiz-antonio-dev">
     <img src="https://img.shields.io/badge/GitHub-LUIZANTONIODEV-181717?style=for-the-badge&logo=github" />
   </a>
+  
   <a href="https://instagram.com/eu_lluizz">
     <img src="https://img.shields.io/badge/Instagram-@eu_lluizz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+  
   <a href="https://www.linkedin.com/in/luizant%C3%B4niorodrigues/">
     <img src="https://img.shields.io/badge/linkedin-LUIZ%20ANTÔNIO%20RODRIGUES-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
